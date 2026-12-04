@@ -1,0 +1,36 @@
+name: Morning Brief
+
+on:
+  schedule:
+    - cron: "30 21 * * *"   # 매일 한국 시간 오전 6시 30분 (GitHub은 UTC 기준이라 21:30)
+  workflow_dispatch:         # 버튼으로 직접 실행할 수 있게 해줌 (테스트용)
+
+jobs:
+  brief:
+    runs-on: ubuntu-latest
+    steps:
+      - name: 코드 가져오기
+        uses: actions/checkout@v4
+
+      - name: Python 설치
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: 필요한 도구 설치
+        run: pip install -r requirements.txt
+
+      - name: ① 뉴스 가져오기
+        run: python fetch_news.py
+
+      - name: ② Claude로 요약하기
+        run: python summarize.py
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+
+      - name: ③ 메일 보내기
+        run: python send_email.py
+        env:
+          GMAIL_ADDRESS: ${{ secrets.GMAIL_ADDRESS }}
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+          TO_ADDRESS: ${{ secrets.TO_ADDRESS }}
