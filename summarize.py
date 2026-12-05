@@ -11,6 +11,7 @@ news.json의 기사들 중 중요한 기사를 Claude가 골라 요약하고,
 import json
 import os
 import re
+from pathlib import Path
 from datetime import datetime, timedelta, timezone
 
 from anthropic import Anthropic
@@ -22,6 +23,7 @@ load_dotenv()
 MODEL = "claude-sonnet-5-5"   # 품질과 비용의 균형이 좋은 모델
 INPUT_FILE = "news.json"
 OUTPUT_FILE = "brief.json"
+ARCHIVE_DIR = Path("docs/data")   # 웹사이트가 읽는 날짜별 브리핑 저장 폴더
 KST = timezone(timedelta(hours=9))
 
 PROMPT = """당신은 곧 회계법인에 입사할 신입 공인회계사를 위한 아침 경제 브리핑 편집자입니다.
@@ -41,6 +43,9 @@ PROMPT = """당신은 곧 회계법인에 입사할 신입 공인회계사를 �
 4. 오늘 전체 흐름을 한 문장으로 요약한 headline,
    오늘 기사와 관련된 경제·회계 용어 1개와 쉬운 설명,
    오늘 생각해볼 질문 1개를 작성하세요.
+5. 오늘 브리핑의 핵심 키워드 3~5개를 뽑으세요.
+   - 짧은 명사 형태로 (예: 금리, 환율, 반도체, 회계기준, 공정가치)
+   - 날마다 같은 주제는 같은 단어로 써서 추이를 비교할 수 있게 하세요.
 
 [중요]
 - 기사 목록에 없는 내용은 지어내지 마세요.
@@ -53,7 +58,8 @@ PROMPT = """당신은 곧 회계법인에 입사할 신입 공인회계사를 �
      "cpa_point": "...", "source": "...", "link": "..."}
   ],
   "term": {"word": "...", "explanation": "..."},
-  "question": "..."
+  "question": "...",
+  "keywords": ["...", "..."]
 }
 
 [기사 목록]
@@ -66,6 +72,27 @@ def extract_json(text):
     if not match:
         raise ValueError("답변에서 JSON을 찾지 못했어요:\n" + text[:500])
     return json.loads(match.group(0))
+
+
+def save_archive(brief):
+    """웹사이트용으로 docs/data/날짜.json에 저장하고, 목록(index.json)을 갱신해요."""
+    ARCHIVE_DIR.mkdir(parents=True, exist_ok=True)
+    date = brief["date"]
+    with open(ARCHIVE_DIR / f"{date}.json", "w", encoding="utf-8") as f:
+        json.dump(brief, f, ensure_ascii=False, indent=2)
+
+    index_file = ARCHIVE_DIR / "index.json"
+    index = []
+    if index_file.exists():
+        with open(index_file, encoding="utf-8") as f:
+            index = json.load(f)
+    index = [d for d in index if d["date"] != date]   # 같은 날짜는 새것으로 교체
+    index.append({"date": date, "headline": brief.get("headline", ""),
+                  "count": len(brief.get("articles", []))})
+    index.sort(key=lambda d: d["date"], reverse=True)  # 최신 날짜가 위로
+    with open(index_file, "w", encoding="utf-8") as f:
+        json.dump(index, f, ensure_ascii=False, indent=2)
+    print(f"웹사이트용 저장 → {ARCHIVE_DIR / (date + '.json')}")
 
 
 def main():
@@ -101,6 +128,7 @@ def main():
 
     with open(OUTPUT_FILE, "w", encoding="utf-8") as f:
         json.dump(brief, f, ensure_ascii=False, indent=2)
+    save_archive(brief)
 
     # 사용량 확인 (비용 감 잡기용)
     u = response.usage
