@@ -82,7 +82,8 @@ def fetch(category, url, since):
             "title": entry.get("title", "").strip(),
             "link": entry.get("link", ""),
             "summary": clean_summary(entry.get("summary", "")),
-            "source": feed.feed.get("title", ""),
+            # 구글 뉴스는 기사마다 실제 언론사 이름이 따로 들어 있어서 그걸 우선 사용
+            "source": (entry.get("source") or {}).get("title") or feed.feed.get("title", ""),
             "published": published.strftime("%Y-%m-%d %H:%M") if published else "",
         })
     print(f"  [성공] {len(articles):>2}건  {feed.feed.get('title', url)}")
