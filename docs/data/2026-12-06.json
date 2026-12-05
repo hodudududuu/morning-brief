@@ -1,0 +1,108 @@
+{
+  "headline": "엔비디아의 20년 만의 분기보고서 지연으로 내부통제가 화두가 된 가운데, 가계 가처분소득 감소와 조선·방산 수주 둔화, 각국 재정·금융 규제 변화가 함께 부각됐습니다.",
+  "articles": [
+    {
+      "category": "회계·감사·규제",
+      "title": "엔비디아, 분기보고서 제출 연기…\"재무보고 내부통제 중대 결함\"",
+      "summary": "엔비디아가 약 20년 만에 분기보고서를 기한 내에 내지 못했습니다. 재무보고 내부통제에 중대한 결함이 있다고 밝혔고, 이사회가 젠슨 황 CEO 관련 조사를 진행 중인 것으로 보도됐습니다. 기존 공시도 재검토 대상이며 주가는 약 8% 급락했습니다.",
+      "why": "시가총액 최상위권 기업의 내부통제 결함 인정이 공시 신뢰와 시장 심리에 직접 충격을 줬기 때문입니다.",
+      "cpa_point": "중대한 취약점은 내부회계관리제도 감사·검토 의견과 과거 재무제표의 재작성(수정) 가능성으로 이어질 수 있으므로, 경영진 관련 이슈가 통제환경과 부정위험 평가에 어떻게 반영되는지 눈여겨봐야 합니다.",
+      "source": "아이뉴스24",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB5cU5jc1ZyVDFVbnVhcU5IVXNKQ25lNzdXUDdBc1FZRDN2NUhGSjV1VEplTm82QXJVMFdTM243OUtLVnlJNnVxbERIaw?oc=5"
+    },
+    {
+      "category": "회계·감사·규제",
+      "title": "코스닥 70% IR 미실시…거래소, 내달 공청회·의무화 추진",
+      "summary": "코스닥 상장사의 약 70%가 기업설명회(IR)를 열지 않는 것으로 나타났습니다. 거래소는 연 1회 이상 IR 개최를 의무화하는 방안을 내달 공청회 등을 거쳐 본격 추진할 계획입니다.",
+      "why": "정보 공개를 늘려 투자자와 기업 사이의 정보 비대칭을 줄이려는 증시 체질 개선 흐름의 하나입니다.",
+      "cpa_point": "IR 의무화로 공시와 재무정보에 대한 외부 관심과 검증 수요가 커질 수 있어, 회계 투명성과 감사 품질의 중요성이 한층 높아집니다.",
+      "source": "연합뉴스 경제 최신기사",
+      "link": "https://www.yna.co.kr/view/AKR20261205025100008"
+    },
+    {
+      "category": "거시경제",
+      "title": "번 돈 24% 세금·이자 등으로…상용직 가구 '쓸 돈' 첫 감소",
+      "summary": "올해 3분기 상용근로자 가구는 번 소득의 약 4분의 1(24%)을 세금, 이자, 연금·사회보험료 등 비소비지출로 썼습니다. 그 결과 가구가 실제로 쓸 수 있는 돈이 처음으로 줄었습니다.",
+      "why": "세금과 이자 부담이 가계의 소비 여력을 깎고 있다는 신호이기 때문입니다.",
+      "cpa_point": "가계의 가처분소득 감소는 소비재·유통 기업의 매출 추정과 가계대출 차주의 신용위험(대손충당금 산정)에 영향을 주는 변수입니다.",
+      "source": "연합뉴스 경제 최신기사",
+      "link": "https://www.yna.co.kr/view/AKR20261205042000002"
+    },
+    {
+      "category": "거시경제",
+      "title": "예산 4분의1 국채로 메우는 日…현금지원에 소비세 감세까지",
+      "summary": "일본이 예산의 약 4분의 1을 국채 발행으로 조달하면서 현금 지원과 소비세 감세까지 추진하고 있다고 보도됐습니다. 재정 지출 확대와 국채 의존이 함께 커지는 모습입니다.",
+      "why": "주요국의 재정 확대와 국채 발행 증가는 글로벌 금리와 채권시장 여건에 영향을 줄 수 있습니다.",
+      "cpa_point": "국채 금리 변동은 할인율을 통해 기업가치 평가와 확정급여채무 평가, 금융자산 공정가치에 영향을 줄 수 있습니다.",
+      "source": "한국경제",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5jdjZZZVgxcDlFUHVFcDhVdFJxS09IWDRyekRCT0hYQUczdl9jTEpGV2RYdzU2Y0lMNEhtTzd0dGlXY3BOanRXR1dWRTFzY042R1NqeFMzb3hGZw?oc=5"
+    },
+    {
+      "category": "산업",
+      "title": "내년 조선업계 수주 17%↓ 전망…발주량 줄고 중국과 경쟁 심화",
+      "summary": "국내 조선업계의 내년 선박 수주 규모가 올해보다 17% 줄 것으로 전망됩니다. 세계적인 발주 감소와 중국 업체와의 경쟁 심화가 원인으로 꼽힙니다.",
+      "why": "수주 둔화는 조선업의 향후 매출과 실적 가시성을 약하게 만듭니다.",
+      "cpa_point": "조선업은 진행률 기준 수익 인식을 쓰므로, 수주 감소와 경쟁 심화는 총계약원가 추정과 수주잔고 평가, 손실 계약 충당부채 검토 때 중요하게 봐야 합니다.",
+      "source": "연합뉴스 경제 최신기사",
+      "link": "https://www.yna.co.kr/view/AKR20261204142200003"
+    },
+    {
+      "category": "산업",
+      "title": "잘나가던 K방산 '고비'…수주 급감·시총 약 100조원 감소",
+      "summary": "글로벌 군비 증강에 힘입어 고속 성장하던 K-방산이 수주 급감과 시가총액 약 100조 원 감소라는 고비를 맞았습니다.",
+      "why": "고성장 기대가 반영됐던 업종의 밸류에이션이 수주 둔화에 얼마나 민감한지 보여주는 사례입니다.",
+      "cpa_point": "수주잔고와 매출 인식 시점이 어긋날 수 있는 업종이라 성장 기대에 기반한 멀티플과 영업권 손상 가정을 점검해야 합니다.",
+      "source": "연합뉴스 경제 최신기사",
+      "link": "https://www.yna.co.kr/view/AKR20261205034600003"
+    },
+    {
+      "category": "기업",
+      "title": "스페이스X, 아폴로와 GPU 리스 최대 513억 달러로 확정… 가중평균 금리 “약 8.28%”",
+      "summary": "스페이스X가 아폴로와 맺는 GPU 리스 규모가 최대 513억 달러로 확정됐습니다. 가중평균 금리는 약 8.28%로 보도됐습니다.",
+      "why": "AI 인프라 확보가 대규모 리스금융 방식으로 이뤄지고 있음을 보여줍니다.",
+      "cpa_point": "대규모 리스는 사용권자산과 리스부채 인식, 증분차입이자율 등 할인율 가정, 리스 기간·조건 판단이 재무제표에 크게 영향을 줍니다.",
+      "source": "https://www.sisaworld.kr/",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4wMU1nUGtxcUZrSG1Eek9LM1RWa1Z3T0pKemx5UzM0bnI2ZzJWOTZvMHF6S0R6WmphVUphSTZWX2dsc2U4M3Z4WEpsX1AyRDVaR1NBQUNscE02d19VdjdwTDVfYXhGTHBjQ1E?oc=5"
+    },
+    {
+      "category": "기업",
+      "title": "골프존카운티 지분 매각 '적정' 평가…노조 \"임직원 기망\" 반발",
+      "summary": "골프존카운티 지분 매각이 '적정'하다는 평가를 받았지만, 노조는 임직원을 기망한 것이라며 반발하고 있습니다.",
+      "why": "지분 매각 가격의 적정성을 두고 이해관계자 간 시각차가 드러난 사례입니다.",
+      "cpa_point": "거래의 적정성 평가는 평가 방법과 가정에 좌우되므로, 평가 가정의 합리성과 독립성이 회계사가 검토할 핵심 포인트입니다.",
+      "source": "뉴스1",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBmeE5QOUVQY0xLTGQycjM2SzBQMmdCeEZxdEFxdHhJcXlJWmVvZE12NkFaSlBDdmtSUEgybUk0a29wNzczX2psV3oxTnozRl9lZHNIb3RrQk5uMlF4?oc=5"
+    },
+    {
+      "category": "떠오르는 화두",
+      "title": "BIS \"달러 스테이블코인, 미 단기 국채 금리 낮추고 달러 강세 이끌어\"",
+      "summary": "국제결제은행(BIS)은 달러 스테이블코인의 수요가 미국 단기 국채 금리를 낮추고 달러 강세를 이끈다고 분석했습니다.",
+      "why": "스테이블코인이 가상자산 시장을 넘어 국채시장과 환율 같은 거시 변수에 영향을 준다는 점을 보여줍니다.",
+      "cpa_point": "스테이블코인 발행·보유 주체의 준비자산 평가와 공시, 그리고 이를 보유한 기업의 자산 분류와 측정 문제가 앞으로 회계·감사 이슈가 될 수 있습니다.",
+      "source": "블록미디어",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1zU1pTQnU1S1NCZGZ2dHpsQ0NIYlZBdHE1WUJFTTdFUDczQTgzQl92alZub29rWVFyanRlOTlPcHR0elhDbXpFZDB6UDlnSGJLQVNlTlBwX20?oc=5"
+    },
+    {
+      "category": "떠오르는 화두",
+      "title": "백악관, 선도 AI 6개사에 첫 안전 기한… “12월 31일까지 외부 감사인”",
+      "summary": "백악관이 선도 AI 기업 6곳에 처음으로 안전 관련 기한을 제시했으며, 제목상 12월 31일까지 외부 감사인과 관련한 조치를 요구한 것으로 보입니다. 구체적인 요구 내용은 목록의 정보만으로는 확인되지 않습니다.",
+      "why": "AI 안전과 책임을 외부 검증 체계에 맡기려는 움직임이 시작됐다는 신호일 수 있습니다.",
+      "cpa_point": "AI에 대한 외부 검증·인증 수요가 커지면 회계법인의 새로운 보증 서비스 영역이 될 수 있어, 관련 기준과 역량 확보 동향을 지켜볼 만합니다.",
+      "source": "https://www.sisaworld.kr/",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9PVGtBQVZsVmpybzRsQV9Bc1d0ZC1lTTFqSFdSZnJ6ZHB6TUxpX1hvbDBOU295WGhQbWxQdDNMNDdTRkRCR1dfeklYOUpBcmp4MjRMcXZ4VFgwV3MwODQwcFhIN2M2WTZtZ2c?oc=5"
+    }
+  ],
+  "term": {
+    "word": "내부회계관리제도의 중대한 취약점(Material Weakness)",
+    "explanation": "재무제표가 중요하게 잘못 작성될 가능성을 제때 막거나 찾아내지 못할 정도로 내부통제에 심각한 구멍이 있는 상태를 말합니다. 기업이 이를 공시하면 투자자는 재무정보 신뢰도를 낮게 평가할 수 있습니다."
+  },
+  "question": "경영진 개인 관련 조사가 회사의 재무보고 내부통제에 중대한 결함으로 번질 때, 감사인은 어떤 절차를 추가해야 할까요?",
+  "keywords": [
+    "내부통제",
+    "국채",
+    "수주",
+    "스테이블코인",
+    "가계소득"
+  ],
+  "date": "2026-12-06"
+}
