@@ -1,0 +1,108 @@
+{
+  "headline": "연준 금리 인하 압박과 변동금리 중심의 이자 부담, 엔비디아 내부통제 논란이 겹치며 금리·AI·회계 신뢰가 오늘의 화두로 떠올랐다.",
+  "articles": [
+    {
+      "category": "거시경제",
+      "title": "트럼프 \"美금리 너무 높은 건 연준 잘못…대폭 인하 필요\"",
+      "summary": "트럼프 미국 대통령이 연준의 올해 마지막 기준금리 결정을 앞두고, 미국 금리가 너무 높은 것은 연준 탓이라며 대폭 인하가 필요하다고 주장했다. 정책 결정 직전에 나온 공개 압박 발언이다.",
+      "why": "연준의 금리 결정과 정치적 압박은 글로벌 자금 흐름과 환율, 기업의 조달비용에 영향을 주는 핵심 변수다.",
+      "cpa_point": "금리 전망이 바뀌면 할인율이 달라져 밸류에이션과 손상검사, 퇴직급여채무 평가에 영향을 줄 수 있다.",
+      "source": "연합뉴스 경제 최신기사",
+      "link": "https://www.yna.co.kr/view/AKR20261207001500071"
+    },
+    {
+      "category": "거시경제",
+      "title": "중소기업 대출 변동금리 80% 육박…이자 부담 커지나",
+      "summary": "국내 5대 은행의 중소기업 대출 잔액 중 변동금리 대출 비중이 80%에 육박한 것으로 나타났다. 시장금리 변화가 중소기업의 이자 부담으로 바로 이어질 수 있는 구조다.",
+      "why": "변동금리 비중이 높을수록 금리 변동이 중소기업의 현금흐름과 상환 능력에 직접 영향을 준다.",
+      "cpa_point": "중소기업 고객은 이자비용 증가에 따른 이자보상배율 악화와 계속기업 가정 평가, 은행의 대손충당금 산정 측면에서 점검이 필요하다.",
+      "source": "연합뉴스 경제 최신기사",
+      "link": "https://www.yna.co.kr/view/AKR20261206038500002"
+    },
+    {
+      "category": "산업",
+      "title": "증시 조정에 자산운용사 3분기 순익 94% 급감…10곳 중 6곳 적자",
+      "summary": "올해 3분기 국내 자산운용사의 당기순이익이 증시 조정에 따른 투자손실과 운용보수 감소 등으로 전분기보다 94% 줄었다. 10곳 중 6곳은 적자를 기록했다.",
+      "why": "증시 변동이 금융업의 수익성에 얼마나 빠르게 반영되는지 보여주는 사례다.",
+      "cpa_point": "자산운용사는 보유 금융상품의 공정가치 평가손익과 수수료수익 인식이 실적을 좌우하므로, 평가 방법과 공시를 감사할 때 중점적으로 봐야 한다.",
+      "source": "연합뉴스 경제 최신기사",
+      "link": "https://www.yna.co.kr/view/AKR20261205051200002"
+    },
+    {
+      "category": "산업",
+      "title": "마이크론, 연간 매출 256% 폭증…HBM4E 양산으로 2027년 AI 반도체 시장 공략",
+      "summary": "마이크론의 연간 매출이 256% 급증했다. 회사는 HBM4E 양산을 통해 2027년 AI 반도체 시장 공략을 노리고 있다.",
+      "why": "AI용 메모리 수요가 글로벌 반도체 업황과 국내 메모리 업체의 경쟁 구도를 좌우하고 있다.",
+      "cpa_point": "급성장 업종은 매출 인식 시점과 재고자산 평가, 대규모 설비투자의 감가상각과 손상 판단이 주요 감사 이슈가 될 수 있다.",
+      "source": "제민일보",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5mTUNhQUlpUG0wMTRKZm55RU8yb2NWSjMxeUtrbHNQNlBQaGlhU0NNSlE0T09Gdkh2c2hNWjdYSE15cHRlaUpLbXZSUWN0VjJlRE9qd2JsRVZLTmFHVVgwc3RZRjNKdw?oc=5"
+    },
+    {
+      "category": "기업",
+      "title": "3분기 영업익 반토막·금감원 제동…박진선 샘표 합병 '안갯속'",
+      "summary": "샘표는 3분기 영업이익이 절반 수준으로 줄었고, 금융감독원이 제동을 걸면서 박진선 대표 관련 합병 추진의 향방이 불투명해졌다. 기사 제목 기준으로는 실적 부진과 규제 당국의 개입이 함께 거론된다.",
+      "why": "합병은 주주 이익과 직결되기 때문에 감독당국의 개입 여부가 거래 성사를 좌우할 수 있다.",
+      "cpa_point": "합병에서는 합병가액 산정의 적정성과 공시 충실성이 핵심이어서, 실적 악화 국면의 기업가치 평가는 감사인과 평가인 모두에게 민감한 쟁점이다.",
+      "source": "한스경제",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9CRGlMYmM0T0M5bUxOZWxSNFpyb2E1YWgycnp2UmZ0MG1nYXYwUXJrR3VESnhBSFNpUlAyRWNkMEszX2pBNU1tU1JWbzhLMzA3NWtjVDdkbGNkWUhvUGxwMDZpb20xVHBsbEZXS9IBb0FVX3lxTFBDUk5OdW12M0ZoRkRhYzB1YTJLR3F1Q0J3RlNVejIzSWVIM2JadzFEdnBDNEtzaW1MaW5iTEVhUGpKZ3lLQk1WUFJ6V09xOEdFbU1HUU1vRFVfZHVHRE41RUF2bDdUalZmaGs2ZzZBQQ?oc=5"
+    },
+    {
+      "category": "기업",
+      "title": "종투사 요건 빠진 신종자본증권, 한화투자증권 연 214억 이자 출혈",
+      "summary": "한화투자증권이 발행한 신종자본증권이 종합금융투자사업자(종투사) 요건에서 빠지면서, 연 214억 원의 이자 부담이 발생하고 있다는 내용이다.",
+      "why": "자본 확충 수단으로 발행한 증권이 규제상 요건을 충족하지 못하면 조달 효과 없이 비용만 남을 수 있다.",
+      "cpa_point": "신종자본증권은 자본과 부채의 분류, 이자(배당)의 회계처리, 규제자본 인정 여부를 구분해서 검토해야 한다.",
+      "source": "한국신용신문",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBpdkYzSk5SLTZneDVDSUh6RlBmb1RNRmd3b29QOWk1VUVtV2NPdFNxcUl4emVyT0NtN3BBZFVQdHdQSXh1Q2JRTjJUdkdTOWNGRklPc3Y4UnpmekRCVWtjWXl4QkNIRE1IMVBN?oc=5"
+    },
+    {
+      "category": "회계·감사·규제",
+      "title": "엔비디아, 젠슨 황 논란에 분기보고서 제출 연기…“내부통제 중대 결함”",
+      "summary": "엔비디아가 젠슨 황 CEO를 둘러싼 논란으로 분기보고서 제출을 미뤘으며, 내부통제에 중대한 결함이 있다는 지적이 나왔다. 다른 보도에서는 약 20년 만의 제출 지연이며 재무제표 수정 가능성과 회계 리스크 확산이 거론된다.",
+      "why": "시가총액이 큰 글로벌 기업의 재무보고 신뢰 문제는 AI 관련 주식과 증시 전반에 파급될 수 있다.",
+      "cpa_point": "분기보고서 지연과 내부통제 결함은 재무보고 내부통제(ICFR) 평가와 감사의견, 재무제표 재작성 위험으로 이어질 수 있는 대표적 감사 쟁점이다.",
+      "source": "Chosunbiz",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQM2ZoSFVWWU13OVdhX0lRSHl4d1NTOVcxN2RiRmROM2tEcHBXV0ltb2xpTEp6dlhlVUZBMXU5MW5JR3RpTWNiekVWVWdiWDlScm1oNi1LeHF4dkxFWURXSldjRGhmcGJUN21zRV9FRFY5ZDZaaHEwVEVfRkFuNzdoUi130gGWAUFVX3lxTE5wa3RGamtjN2ZxNUhEV0lKaFV4dXpUWElWY0xqZXMwV1RORVJVdE5tUFVSRi14bERRME5zUTd4R05CbnZuR2xkLVJEU0lpNEVQY2tXVXFUVWpBTmhIMjZWRVFsenVPaUhqMk1YY19famUtbmtFMS02Mlh6b0x5Y0NWXy1NZFhTRHY3MW9YcndCUXh3Z3A4UQ?oc=5"
+    },
+    {
+      "category": "회계·감사·규제",
+      "title": "[단독] 미지정 회계사 수습처 배정, 100명 중 2명 신청했다",
+      "summary": "수습처를 구하지 못한 미지정 공인회계사를 대상으로 한 수습처 배정제에 100명 중 2명만 신청한 것으로 알려졌다. 다른 보도에서는 이 제도의 지속 여부가 불투명하다고 전한다.",
+      "why": "신입 회계사의 실무수습 기회와 직결되는 제도여서 진로와 채용 환경에 직접 영향을 준다.",
+      "cpa_point": "수습처 확보는 회계사 등록과 경력 형성의 출발점이므로, 법인별 채용 동향과 수습 제도 변화를 꾸준히 챙겨야 한다.",
+      "source": "서울경제",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9UemZpUTJIWXcwT0ZSdHNkX1EwWnBvMTAyVDNXbWxjUHhzaE92UFVndmY0b0hJT2xiNjBlMzRYNXQxeHdLNWNNSHVUV29pZEJlOGfSAVNBVV95cUxPSlZQUUp2NWVtTE9fckp0eFZCdENKaXlmX0hUM1IzLTh6ZHY4RkhlaWdoTEM3OU01bElzdV9sSW9NNUlEUDc3M0xBVEtWQkxTQkNDYw?oc=5"
+    },
+    {
+      "category": "떠오르는 화두",
+      "title": "너무 강해서 팔고, 기대에 못미쳐 팔고…AI 딜레마 빠진 시장, 산타는 올까",
+      "summary": "AI 관련 지표가 너무 강해도, 기대에 못 미쳐도 매도가 나오는 시장의 딜레마를 다룬 칼럼이다. 연말 '산타 랠리'가 올지 가늠하는 내용이다.",
+      "why": "AI 기대가 이미 주가에 상당 부분 반영되어 시장이 작은 실적 변화에도 민감해졌음을 보여준다.",
+      "cpa_point": "AI 관련 기업을 평가할 때는 높은 성장 기대를 반영한 가정이 과도하지 않은지, 민감도 분석이 충분한지를 점검해야 한다.",
+      "source": "한국경제",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5kTlFNb2lmcXBXNGZtbzNLSllpVEFMbUlzVkRZUXk2QUVMTWZVcUxkck1Fbm1nQXRDaGlBWHZfX0Y3S3ZQcU1WYS13RVI5bUFpMGVrMjRlVlpsQQ?oc=5"
+    },
+    {
+      "category": "떠오르는 화두",
+      "title": "홍콩 토큰화 펀드, 외주 맡겨도 책임은 제공사 몫",
+      "summary": "홍콩의 토큰화 펀드 규제에서는 운영 일부를 외부 업체에 맡기더라도 최종 책임은 펀드 제공사가 진다는 취지의 내용이다.",
+      "why": "토큰화 자산이 제도권 금융으로 들어오면서 외주 구조에서도 책임 소재를 분명히 하는 흐름이 나타나고 있다.",
+      "cpa_point": "외부 서비스 조직에 업무를 위탁한 경우, 위탁사의 통제 환경이 감사 위험에 미치는 영향과 이를 어떻게 평가할지 고민해야 한다.",
+      "source": "코인리더스",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBoeWx0RTFMd1pCWWczM1hZcXRNR0haMjBOdWdyUWhUTnJxS1UzMjV1N0p3ZTFITVd4cXVYdWRmdkxaNklIbFdFMm5R?oc=5"
+    }
+  ],
+  "term": {
+    "word": "내부통제",
+    "explanation": "회사가 재무제표를 정확하게 작성하고 부정이나 오류를 막기 위해 갖추는 규칙과 절차의 체계를 말합니다. 이 체계에 중대한 결함이 있으면 재무정보를 믿기 어려워지고, 감사인은 이를 감사의견과 위험평가에 반영합니다."
+  },
+  "question": "엔비디아처럼 시가총액이 큰 기업에서 분기보고서 제출 지연과 내부통제 결함이 드러났다면, 감사인은 어떤 추가 절차를 고려해야 할까?",
+  "keywords": [
+    "금리",
+    "AI",
+    "반도체",
+    "내부통제",
+    "수습회계사"
+  ],
+  "date": "2026-12-07"
+}
