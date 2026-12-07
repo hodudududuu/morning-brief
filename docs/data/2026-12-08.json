@@ -1,0 +1,99 @@
+{
+  "headline": "회계법인은 매출이 늘어도 감사보수가 3년째 떨어지고, 엔비디아의 거래 공시와 증권사의 PRS 충당금처럼 회계 쟁점이 부각된 하루였습니다.",
+  "articles": [
+    {
+      "category": "회계·감사·규제",
+      "title": "회계법인 매출 6.2조원에도 감사보수 3년째 하락…금감원, 감사품질 점검 강화",
+      "summary": "지난해 회계법인 매출은 6.2조원으로 늘었지만 평균 감사보수는 3년째 하락했습니다. 다른 보도들에 따르면 매출 증가는 세무·경영자문 같은 비감사 부문이 이끌었고, 5년 미만 저연차 회계사 비중은 30% 아래로 내려갔습니다. 금감원은 감사품질 점검을 강화하는 것으로 전해집니다.",
+      "why": "감사보수는 하락하는데 비감사 매출 의존도와 고연차 쏠림이 커지면서 감사품질과 업계 구조가 함께 도마에 오르고 있습니다.",
+      "cpa_point": "신입 회계사는 감사 보수 압박 속에서도 품질 점검이 강화되는 환경에 놓이므로, 감사 시간 배분과 문서화 같은 기본기와 비감사 업무 간 독립성 관리가 중요해집니다.",
+      "source": "아주경제",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9wbFhhamhyYnFlemNMTk5LdUFQaVRmMDhBU3l6NzlOLTdXQU1rSHpJNEpldzZKYXlJSnBhTDY0MmJXNk80Ymo1WDVPbW42MGdYNGZaV21BSHZTd9IBWEFVX3lxTFBSTEhxZDBGRWZoNlR2UzdRVnBmN3pzcTlfa2xFTkNDeXdMUmg3eExmUFdlZnhXOXNpTk0wVHE3bVdrVmxpZTAxYkFmYmRGTi1hRlNxNUY0eHc?oc=5"
+    },
+    {
+      "category": "회계·감사·규제",
+      "title": "엔비디아 덮친 회계 리스크…메가스피드 거래에 재무제표 재작성 가능성까지",
+      "summary": "엔비디아가 메가스피드와의 거래를 둘러싼 회계 리스크에 직면했다는 보도입니다. 제목에는 재무제표 재작성 가능성이 언급되어 있고, 같은 사안을 다룬 다른 보도들은 공시 문제와 특수관계자 거래 여부를 쟁점으로 짚었습니다.",
+      "why": "세계 시가총액 최상위권 기업에서 거래 공시와 재무제표 신뢰성 문제가 제기됐다는 점에서 시장과 규제 당국이 주목할 수 있습니다.",
+      "cpa_point": "거래 상대방이 특수관계자인지에 따라 공시 범위와 감사 절차가 달라지고, 오류가 확인되면 재작성으로 이어질 수 있어 특수관계자 식별과 공시 적정성이 핵심 점검 사항입니다.",
+      "source": "뉴스핌",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE82VFhoQmhoWTFQY0tOMVp5X2s3dEN4N3JXQjVCc3Y5azA1ekJwWXloMVJlNmhRd3lJX2Q0RWxLWFkyMElXQ1VDallWNkpHMUEwVDJVU0M1WDFmcEVi?oc=5"
+    },
+    {
+      "category": "회계·감사·규제",
+      "title": "자본시장대전환위, '의무공개매수 50%+1주' 제동…입법 변수",
+      "summary": "국회에서 논의 중인 '50%+1주' 방식의 의무공개매수 제도에 자본시장대전환위원회가 제동을 걸었습니다. 이에 따라 입법 과정에서 변수가 생겼다는 내용입니다.",
+      "why": "의무공개매수 기준은 M&A 때 경영권 프리미엄과 소액주주 보호 방식을 바꿀 수 있는 제도라 인수 구조 전반에 영향을 줍니다.",
+      "cpa_point": "제도가 바뀌면 인수 가격과 지분 취득 구조가 달라져 밸류에이션 가정과 기업결합 회계 처리의 전제도 영향을 받을 수 있어 입법 진행 상황을 계속 확인해야 합니다.",
+      "source": "연합뉴스 경제 최신기사",
+      "link": "https://www.yna.co.kr/view/AKR20261207151100002"
+    },
+    {
+      "category": "산업",
+      "title": "금감원 “PRS→대출” 판정에 한투·NH증권 타격…신용공여 한도·충당금 이중고",
+      "summary": "금융감독원이 PRS 거래를 대출로 판정하면서 한국투자증권과 NH투자증권이 부담을 안게 됐다는 보도입니다. 두 증권사는 신용공여 한도와 충당금 부담을 동시에 겪을 수 있다고 합니다.",
+      "why": "파생 거래의 성격을 대출로 보는 감독 판단은 증권업의 영업 한도와 건전성 관리에 직접 영향을 줍니다.",
+      "cpa_point": "거래 실질에 따라 계정 분류가 달라지면 신용공여 한도 산정과 대손충당금 인식이 바뀌므로, 계약의 경제적 실질을 어떻게 판단하는지가 감사 쟁점이 됩니다.",
+      "source": "아시아투데이",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5hcjdPMXZJYlBkMGIzRHlLNWNibWlWWTVaMjFaMnE1VzdzV2pFVDliLWhZOEsyS2R1OHJQeXZKYXNqZWdqaEVJVFkwdUdVQzhXR1Vac3B5Y3lxWHhueGxuRE11THNib1FKUE5ZbW9R?oc=5"
+    },
+    {
+      "category": "산업",
+      "title": "KDB생명 매각 또 불발…달라진 생보사 몸값 공식",
+      "summary": "KDB생명 매각이 또다시 무산됐다는 보도입니다. 제목에 따르면 생명보험사의 몸값을 매기는 공식이 예전과 달라졌다는 점이 배경으로 보입니다.",
+      "why": "보험사 인수 가격을 매기는 기준이 바뀌고 있다는 신호여서, 금융업 M&A 시장의 눈높이 차이를 보여줍니다.",
+      "cpa_point": "보험사 가치평가는 어떤 가정과 회계기준에 기반하는지에 따라 값이 크게 달라질 수 있어, 매각 불발 사례는 실사와 밸류에이션 자문 업무에서 참고할 만합니다.",
+      "source": "머니투데이",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5PakR0c3g0RlZVdEZPRVlWcFVVMDE5d2RIQzV0YzAzZjN0X1BIaVZjQXgzaTk4WEpyVkhMdEI5RWRyd19PTnBwYlhJTVE4MTVpWEtEVTFJTWh6djZLVXdGU2N3TWhDTUsyMHBB0gFwQVVfeXFMUEZUUTFyZGNxX2d3MmdPV1M3a3BzSTBJT1prbE5FeS11SmlHRWFvNmhvRVRVNGxIQk1pcUhqRldxTk1GZmV5Nm1wLWRSZzZaOW1nZVA4VnkyT2tTX0RrSE8yc3NkUWZWUEdYY3hYUmVXMg?oc=5"
+    },
+    {
+      "category": "기업",
+      "title": "LG엔솔, 사이버공격에 초유의 공장 셧다운 후 재가동 수순(종합3보)",
+      "summary": "LG에너지솔루션이 랜섬웨어로 추정되는 사이버 공격을 받아 전 세계 생산라인 가동을 중단했다가 재가동 단계에 들어갔습니다. 회사로서는 이례적인 규모의 공장 가동 중단입니다.",
+      "why": "사이버 공격이 생산 중단으로 이어지면 실적과 공급망에 직접 타격을 주는 경영 리스크로 확인되었습니다.",
+      "cpa_point": "가동 중단에 따른 손실, 복구 비용, 재고·자산 손상 가능성, 정보기술 일반통제와 내부통제 평가가 재무제표와 감사 위험 평가에 영향을 줄 수 있습니다.",
+      "source": "연합뉴스 경제 최신기사",
+      "link": "https://www.yna.co.kr/view/AKR20261207138751003"
+    },
+    {
+      "category": "거시경제",
+      "title": "한국, OECD 가입 30년 1인당 GDP 2.6배로…출산율은 절반으로 뚝",
+      "summary": "한국이 OECD에 가입한 지 30년이 지나는 동안 1인당 GDP는 2.6배로 늘었습니다. 반면 출산율은 절반으로 줄었고 노동생산성도 과제로 지적됩니다.",
+      "why": "소득 성장과 저출산이 함께 나타나면서 한국 경제의 장기 성장 동력과 인구 구조 문제가 부각됩니다.",
+      "cpa_point": "인구 감소와 생산성 정체는 장기 성장률과 할인율 가정에 반영되므로 기업 가치평가나 자산손상 검토 시 거시 가정의 타당성을 따져야 합니다.",
+      "source": "연합뉴스 경제 최신기사",
+      "link": "https://www.yna.co.kr/view/AKR20261207134600003"
+    },
+    {
+      "category": "떠오르는 화두",
+      "title": "비트코인 급락에 국내 거래대금 2.3배…김치프리미엄 연중 최고",
+      "summary": "비트코인이 급락한 뒤 국내 주요 가상자산 거래소 4곳의 하루 평균 거래대금이 급락 전의 2.3배인 3조7천억원으로 늘었습니다. 김치프리미엄도 올해 들어 가장 높은 수준을 기록했습니다.",
+      "why": "가격이 급락한 구간에 국내 거래가 오히려 몰리고 해외와의 가격 차이도 커져 시장 변동성과 투자 심리를 가늠할 수 있습니다.",
+      "cpa_point": "가상자산의 가격 변동은 보유 기업의 평가손익과 공시에 영향을 주고, 거래소의 이용자 자산과 수익 인식도 회계·감사 쟁점이 될 수 있습니다.",
+      "source": "연합뉴스 경제 최신기사",
+      "link": "https://www.yna.co.kr/view/AKR20261207154700002"
+    },
+    {
+      "category": "떠오르는 화두",
+      "title": "서울시, 지자체 최초 예금토큰 도입 추진…가맹점 정산 단축",
+      "summary": "서울시가 지방자치단체 최초로 지역사랑상품권 가맹점의 결제대금 정산에 예금토큰을 활용하는 실증사업에 나섭니다. 이를 통해 가맹점으로의 정산 기간을 줄이는 것이 목표입니다.",
+      "why": "예금토큰이 공공 결제에 실제로 쓰이기 시작하면서 디지털 화폐형 결제 수단이 제도권 금융으로 확산되는 흐름을 보여줍니다.",
+      "cpa_point": "새로운 결제·정산 방식이 도입되면 자금 흐름과 정산 통제가 달라지므로 감사에서는 거래 기록의 완전성과 내부통제를 새로 점검해야 합니다.",
+      "source": "연합뉴스 경제 최신기사",
+      "link": "https://www.yna.co.kr/view/AKR20261207144700004"
+    }
+  ],
+  "term": {
+    "word": "특수관계자 거래",
+    "explanation": "회사와 대주주, 임원, 계열사처럼 서로 영향력을 행사할 수 있는 관계에 있는 상대방과 하는 거래를 말합니다. 조건이 시장 거래와 다를 수 있어 회계기준에서 별도로 공시하도록 하고, 감사 때도 중점적으로 살펴봅니다."
+  },
+  "question": "거래 상대방이 특수관계자인지 여부를 감사인은 어떤 절차로 확인해야 하며, 이를 놓치면 재무제표에 어떤 문제가 생길까요?",
+  "keywords": [
+    "감사보수",
+    "회계법인",
+    "특수관계자",
+    "가상자산",
+    "충당금"
+  ],
+  "date": "2026-12-08"
+}
