@@ -1,0 +1,108 @@
+{
+  "headline": "회계기준 변경과 감리 강화로 이익의 '질'이 중요해진 날, 외국인 매도와 금융권 해킹 위협까지 겹쳐 시장 신뢰가 시험대에 올랐다.",
+  "articles": [
+    {
+      "category": "거시경제",
+      "title": "외국인, 11월 국내 주식 20조원 가까이 팔았다…3개월째 순매도",
+      "summary": "지난달 외국인 투자자가 국내 주식을 20조원 가까이 순매도했다. 순매도는 3개월 연속 이어졌다.",
+      "why": "외국인 자금 흐름은 증시와 환율, 기업의 자금조달 여건을 가늠하는 대표 지표다.",
+      "cpa_point": "외국인 매도로 주가가 떨어지면 상장사의 공정가치 평가손익과 지분증권 손상 판단, 밸류에이션 가정(할인율 등)을 다시 점검해야 할 수 있다.",
+      "source": "연합뉴스 경제 최신기사",
+      "link": "https://www.yna.co.kr/view/AKR20261217176200002"
+    },
+    {
+      "category": "거시경제",
+      "title": "은행 평가서 부실징후기업 308개사…외감기업 영업이익률은 상승 - 데일리팝",
+      "summary": "은행의 신용위험 평가에서 부실징후기업으로 분류된 곳이 308개사로 집계됐다. 한편 외부감사 대상 기업의 영업이익률은 상승한 것으로 나타났다.",
+      "why": "기업 전반의 수익성이 개선되는 가운데에도 일부 기업은 부실 위험이 커지는 양극화를 보여준다.",
+      "cpa_point": "부실징후 기업은 계속기업 가정 평가, 대손충당금(기대신용손실) 산정, 감사 위험평가에서 우선 점검 대상이 된다.",
+      "source": "데일리팝",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5XamZaLURQQnUzTXE5U3NRd3JtQmJVSVVNTFp1aFo3M3pVWTBQbXA1RDc5UENuRHhIVUtPWlJySzhPd0VQSHAwanh6UDBScFdiRTltLTZtY3MxdUdESDRzUnV2MXdkc0Zu?oc=5"
+    },
+    {
+      "category": "산업",
+      "title": "고금리에 14조원까지 큰 PRS 시장… 금감원 ‘대출’ 분류에 증권사 비상 - Chosunbiz",
+      "summary": "고금리 환경에서 PRS 시장이 14조원 규모까지 커졌다. 금융감독원이 PRS를 '대출'로 분류하기로 하면서 증권사들이 대응에 나서고 있다.",
+      "why": "상품을 어떻게 분류하느냐에 따라 증권사의 규제 부담과 사업 방식이 달라질 수 있다.",
+      "cpa_point": "대출로 분류되면 건전성 분류, 충당금 적립, 자본비율과 관련 공시에 영향을 줄 수 있어 거래의 실질에 따른 계정 분류를 확인해야 한다.",
+      "source": "Chosunbiz",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbjVPcXBURFQ1THZuSkNONG1nQXpqaUlHZFZ4VUNPTWYxSnduOTA2ZWtFUHBFRGk0RmFNTGpfYnd5Y1dpakdWYWQtTTBoaW93UXczQmk4c1ROM1NjZm5xUkVVNWlSRS02Z2tjUHV2eGg4RVpkYVg5V3hOZDFzOENrdVpoZWxncmNT0gGcAUFVX3lxTE5jU3JKQkppSm1hU19WTzI5Y2xHZ0Z4VnZXR0ZzY1ZJaXRoakRObFBaQ2ZRTVZ4cUYtOS00elhzckx2QUJfYk9vNmR4WWs1Q0ZFNE5PYzdvRk9DNDZweXBhOG0xOV9KbFVnTE1RWWluYTNvbmc4WHlQZWttTzc4R3VCUGRfT0NZdHAwV0pSanFjU3ZEc2s1bjYybkZsbQ?oc=5"
+    },
+    {
+      "category": "기업",
+      "title": "HK이노엔, 유럽 47개국에 케이캡 기술수출…7천600억원 규모",
+      "summary": "HK이노엔이 위식도역류질환 신약 케이캡(성분명 테고프라잔)을 유럽 47개국에 기술수출한다. 계약 규모는 약 7천600억원이다.",
+      "why": "국내 제약·바이오 기업이 대규모 해외 기술수출로 수익원을 넓히는 사례다.",
+      "cpa_point": "기술수출 계약의 계약금과 단계별 마일스톤은 수행의무 식별과 수익인식 시점(IFRS 15) 판단이 핵심이며, 규모 표기(총액 vs 확정 수령액)도 구분해 봐야 한다.",
+      "source": "연합뉴스 경제 최신기사",
+      "link": "https://www.yna.co.kr/view/AKR20261217186300017"
+    },
+    {
+      "category": "기업",
+      "title": "[시행사분석] 장부 따로 주석 따로…피데스개발, 공시 곳곳서 '딴소리' - www.ebn.co.kr",
+      "summary": "시행사 피데스개발의 공시에서 장부 수치와 주석 설명이 서로 다르다는 지적이 나왔다. 공시 곳곳에서 내용이 일치하지 않는다는 분석이다.",
+      "why": "재무제표 본문과 주석이 어긋나면 투자자와 채권자가 기업의 재무 상태를 잘못 판단할 수 있다.",
+      "cpa_point": "감사 시 재무제표 본문과 주석, 사업보고서 간 정합성 점검은 기본 절차이며, 불일치는 내부통제 미비나 왜곡표시의 신호일 수 있다.",
+      "source": "www.ebn.co.kr",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0ta0RNckU2MUZiYUpzMDBWZXB6eUpCUHhZTDg3QmpCQmhSNUdtSy1CLXgzVmVJYU5WaFlsRnZUWkZRMXcxRTlnT2xtU2JSYnl5T1NqZXVYVjZING1iVGRNQXh2elFtd05Z?oc=5"
+    },
+    {
+      "category": "회계·감사·규제",
+      "title": "똑같이 벌어도 영업익 달라지는 IFRS18에 바빠진 재계… 대기업 성과급·세금도 ‘영향권’ - Chosunbiz",
+      "summary": "새 회계기준 IFRS18이 적용되면 같은 실적이라도 보고되는 영업이익이 달라질 수 있어 재계가 대응에 분주하다. 영업이익을 기준으로 삼는 성과급과 세금 문제에도 영향이 예상된다.",
+      "why": "영업이익은 기업 평가와 보상, 세금 등 여러 의사결정의 기준이어서 정의가 바뀌면 파급 범위가 넓다.",
+      "cpa_point": "회계사는 영업이익 구성 항목의 분류 변경을 점검하고, 전기 비교 수치 재작성과 이익 기반 멀티플 밸류에이션의 비교가능성을 확인해야 한다.",
+      "source": "Chosunbiz",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUG13N05wOFlqRERVUW4yM29OMUhSSkR4VjJ6XzZHT2loNWVRQmxwVHlCSDJhSUhKenB5SXlCcFlEMTVybThXWFRBZXNCTmt4WGdjSFlNNWhsRm9pYzJKR1JNUUdXRUhtZHYxdlUwMTZZRUd2Y2pwNkk1eWc4YmZxUERpcWI1MDRSVXQ5UkVJUG8wZ2ZfbVJuZtIBmAFBVV95cUxNUG13N05wOFlqRERVUW4yM29OMUhSSkR4VjJ6XzZHT2loNWVRQmxwVHlCSDJhSUhKenB5SXlCcFlEMTVybThXWFRBZXNCTmt4WGdjSFlNNWhsRm9pYzJKR1JNUUdXRUhtZHYxdlUwMTZZRUd2Y2pwNkk1eWc4YmZxUERpcWI1MDRSVXQ5UkVJUG8wZ2ZfbVJuZg?oc=5"
+    },
+    {
+      "category": "회계·감사·규제",
+      "title": "23년 만에 회계감리 조직 늘린 금감원…’20년 점검주기’ 확 줄인다 - 네이트뷰",
+      "summary": "금융감독원이 23년 만에 회계감리 조직을 확대했다. 기업 재무제표를 점검하는 주기도 20년 수준에서 크게 단축할 계획이다.",
+      "why": "감리 대상에 오를 가능성이 높아져 기업과 감사인의 회계 투명성 부담이 커진다.",
+      "cpa_point": "감리 주기가 짧아지면 감사조서의 문서화, 중요 추정과 판단에 대한 근거, 전문가적 의구심 입증이 더 중요해진다.",
+      "source": "네이트뷰",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9VVkxBYWt3Q3hpcHhFVnM1WkZYZko3TDVGbG5YYmlHdnZ1MG1pSlBydFRkcjRxUERnWGRXNzhjdy04M0ZSRXVIakcyZDdFVkNnSTNwVtIBWkFVX3lxTE5qempHQXZBMmtGSGtQUnZBLVZpQUUxb2Fpai1QUWNjR1FvZVBnMk9IcTFMMk8wdW1ySEF3LUlCdUh6QkZaRjJpWEZmUWdqZlhBOEtTMnVpV3N1QQ?oc=5"
+    },
+    {
+      "category": "회계·감사·규제",
+      "title": "가짜 매출에 남의 회사 재고까지…감사인 속인 코스닥 상장사 - 비즈워치",
+      "summary": "한 코스닥 상장사가 허위 매출을 만들고 다른 회사의 재고를 자사 재고처럼 꾸며 감사인을 속인 사실이 드러났다.",
+      "why": "분식회계가 감사 단계를 통과한 사례는 감사 품질과 투자자 보호 문제를 다시 부각한다.",
+      "cpa_point": "매출 실재성 검증과 재고 실사·외부조회처럼 제3자 증거를 확보하는 절차가 왜 필요한지 보여주는 사례로, 부정 위험 대응 절차를 점검하게 한다.",
+      "source": "비즈워치",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1XS2VlZG9XYXJDc2VaTmJRQ1IzeWZvdUdXemRSVEwzODloMDkyZ2FKLXZkbmlDTmF2eWdxV2tNWWFubG1ybHpHTnJHY2o5dlF0MjEwX20zOHRfMllJdmhjVWNOQ0V4a2lwaXc?oc=5"
+    },
+    {
+      "category": "떠오르는 화두",
+      "title": "금융위, 은행권 해킹 비상에 5대 지주·은행 소집한다",
+      "summary": "최근 잇달아 해킹 피해가 발생하자 금융위원회가 다음 주 5대 금융지주와 은행을 소집한다. 같은 날 보도에서는 4대 은행 모두 해킹 피해를 입었고 AI를 활용한 공격이 진화하고 있다고 전했다.",
+      "why": "AI를 악용한 사이버 공격이 금융권 보안 체계를 위협하면서 금융 신뢰와 규제 대응이 핵심 과제가 됐다.",
+      "cpa_point": "정보 유출과 해킹 사고는 IT 일반통제 평가, 우발부채·충당부채 인식, 공시 필요성 검토 등 감사 위험평가에 반영해야 할 사안이다.",
+      "source": "연합뉴스 경제 최신기사",
+      "link": "https://www.yna.co.kr/view/AKR20261217176100002"
+    },
+    {
+      "category": "떠오르는 화두",
+      "title": "산림 탄소 회계, 공통 기준 마련할 수 있을까… 드랙스(Drax), 기초 프레임워크 논의 문서 공개 - https://www.2news.co.kr/",
+      "summary": "에너지 기업 드랙스(Drax)가 산림 탄소 회계의 공통 기준을 마련하기 위한 기초 프레임워크 논의 문서를 공개했다. 산림 탄소를 어떻게 계산하고 보고할지에 대한 표준화 논의가 시작됐다.",
+      "why": "탄소 배출과 흡수의 측정 기준이 제각각이면 기업의 지속가능성 공시를 서로 비교하기 어렵다.",
+      "cpa_point": "지속가능성 정보의 측정 기준이 불명확하면 인증(assurance) 업무에서 적합한 기준 요건을 충족하는지 판단하기 어려워질 수 있다.",
+      "source": "https://www.2news.co.kr/",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE95Y3U3Zm14enNfR2xYcUF3MVlkeTBjYUdQWWIxUm1xajZZYVg2SE4tb0hXd01nR0g0VUxXbTA5cFRXMkgxNUVuN1dJc1VTVkpYamRxMDdzdk0wRGFlWkRRdXlBQi13VERZ?oc=5"
+    }
+  ],
+  "term": {
+    "word": "회계감리",
+    "explanation": "금융감독당국이 상장사 등의 재무제표가 회계기준에 맞게 작성됐는지 사후에 점검하는 절차입니다. 위반이 적발되면 과징금 등 제재를 받을 수 있고, 감사인의 감사가 제대로 이뤄졌는지도 함께 점검 대상이 됩니다."
+  },
+  "question": "IFRS18 도입으로 영업이익의 산정 방식이 달라진다면, 영업이익을 기준으로 한 성과급이나 기업가치 평가는 어떻게 달라져야 할까요?",
+  "keywords": [
+    "회계기준",
+    "감리",
+    "외국인",
+    "해킹",
+    "영업이익"
+  ],
+  "date": "2026-12-18"
+}
