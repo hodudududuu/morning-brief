@@ -1,0 +1,108 @@
+{
+  "headline": "한은 지방이전 논란과 IASB 위원장·주요 그룹 CFO 회동 등 회계기준 이슈가 겹친 가운데, 손상차손·장부 열람 같은 회계 감시 이슈가 이어진 하루",
+  "articles": [
+    {
+      "category": "거시경제",
+      "title": "李대통령,한은에 \"지방이전 협조해야…정책독립, 예외근거 아냐\"",
+      "summary": "미국을 방문 중인 이재명 대통령이 한국은행 임직원들이 본점 지방 이전에 반발하는 것과 관련해 협조해야 한다는 입장을 밝혔다. 대통령은 정책 독립성이 이전 대상에서 빠질 근거는 아니라고 했다. 한은 내부에서는 이전이 중앙은행의 독립성을 훼손할 수 있다는 반발이 나오고 있다.",
+      "why": "중앙은행의 위치와 독립성을 둘러싼 논쟁이라 통화정책 신뢰도와 금융시장 인식에 영향을 줄 수 있다.",
+      "cpa_point": "한은과 금융 공공기관의 이전 논의가 구체화되면 금융권 고객 기업의 비용 구조와 시장 환경 전망에 변수가 되므로, 금리·환율 가정을 쓰는 밸류에이션에서 관련 불확실성을 점검해야 한다.",
+      "source": "연합뉴스 경제 최신기사",
+      "link": "https://www.yna.co.kr/view/AKR20261219005200001"
+    },
+    {
+      "category": "거시경제",
+      "title": "주유소 기름값 31주째 하락…서울 5주 연속 평균 1천800원대",
+      "summary": "전국 주유소 기름값이 31주 연속 내렸다. 서울 휘발유 평균 가격은 5주 연속 1천800원대를 기록했다.",
+      "why": "유가 하락세는 물가, 기업 원가, 가계 소비 여력을 가늠하는 기초 지표다.",
+      "cpa_point": "유류비 비중이 큰 운송·정유·화학 업종은 원가율과 재고자산 평가(저가법)에 영향을 받을 수 있어 분석적 검토 때 눈여겨볼 항목이다.",
+      "source": "연합뉴스 경제 최신기사",
+      "link": "https://www.yna.co.kr/view/AKR20261218153700003"
+    },
+    {
+      "category": "산업",
+      "title": "어린이 장난감에 어른들 '오픈런'…치이카와 열풍에 업계 '들썩'",
+      "summary": "일본 인기 캐릭터 '치이카와'(국내명 먼작귀) 열풍이 식품·외식업계부터 편의점, 백화점까지 퍼지고 있다. 어린이용 장난감에 어른 소비자가 몰려 '오픈런'까지 벌어지고 있다.",
+      "why": "캐릭터 IP 기반 소비가 여러 유통·식품 업종의 판촉과 매출 전략을 바꾸고 있음을 보여준다.",
+      "cpa_point": "IP 협업 상품은 한정판 수요에 따라 재고 수준과 매출 변동성이 커질 수 있어 재고자산 평가와 기간귀속(cut-off) 위험을 함께 봐야 한다.",
+      "source": "연합뉴스 경제 최신기사",
+      "link": "https://www.yna.co.kr/view/AKR20261218156400030"
+    },
+    {
+      "category": "산업",
+      "title": "KF-21 개발비 정산 10년 6개월 만에 마무리…방산원가 제도 개선 과제 부상 - 뉴스투데이",
+      "summary": "KF-21 체계개발사업의 개발비(원가) 정산이 10년 6개월 만에 마무리됐다. 이 과정에서 방산원가 제도를 개선해야 한다는 과제가 부각됐다.",
+      "why": "장기 방산 사업의 원가 정산 방식은 방산업체의 수익성과 정부 계약의 투명성에 직결된다.",
+      "cpa_point": "장기 개발·계약 사업은 총원가 추정 변경과 정산 결과가 수익인식과 손익에 영향을 주므로 방산업체 감사에서 핵심 위험 영역이 된다.",
+      "source": "뉴스투데이",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4yN0RVU2N1YnZiOXlNMHJRem5KZEUwb1ppb3BxeVZwaVJ5TzdnMG9BZVEtUGpYSTd5MFA4ZUVyUldiZjUzX1dHdVFJWmRYTlJpeUhZYTZxdkowaEpoZnc?oc=5"
+    },
+    {
+      "category": "기업",
+      "title": "SK(주), SK에코플랜트 완전자회사 추진… 회계법인 평가는 엇갈렸다 - 뉴스W",
+      "summary": "SK(주)가 SK에코플랜트를 완전자회사로 만드는 방안을 추진 중이다. 이와 관련한 회계법인들의 평가는 서로 엇갈렸다고 보도됐다.",
+      "why": "지배구조 개편에서는 어떤 가치평가를 쓰느냐에 따라 주주 간 이해관계가 달라진다.",
+      "cpa_point": "같은 대상에도 회계법인마다 평가 결과가 다르다는 점은 평가 가정(할인율, 추정 현금흐름)의 합리성과 독립성이 검증받는다는 뜻이며, 평가업무를 하는 회계사에게 직접 해당하는 이슈다.",
+      "source": "뉴스W",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAzWGk0VUE5bjEwRXN2aDdPdndHbG5JTC0zMXVrbVg0RGRla1A5YzItSzlpM295SF9JS3pwc2RLMHUyd2ZlR2M0WUJLTXV3VXpQdVVac2tkUkx3aHpyNXNPNDdpSVdKejNC0gFsQVVfeXFMTzFVendQZUNGX3hLSEpXVEV6MDhhbnp1MDU5NWxsRGlsM25xNG8wZVVxVENEOWRVUnlOUDFhVFRtamE1RFIxdTRaelJ3UTdxSGFicEpZQ1dpbWlXTUNiZWFLSVlsZzU5azBwR1Zo?oc=5"
+    },
+    {
+      "category": "기업",
+      "title": "법원, VIP운용 손 들어줬다…대원산업 ‘내부거래 10년치’ 장부 열람 허용 - 에너지경제신문",
+      "summary": "법원이 VIP자산운용이 대원산업을 상대로 낸 회계장부 열람·등사 가처분 신청을 일부 인용했다. 보도에 따르면 열람 대상에는 내부거래 10년치 장부가 포함된다.",
+      "why": "주주가 회계장부를 열람할 권리를 법원이 인정한 사례로, 소액·기관 주주 활동이 커지는 흐름을 보여준다.",
+      "cpa_point": "특수관계자 거래는 공시와 감사에서 핵심 위험 영역이므로, 장부 공개 압박은 회사의 내부거래 기록과 주석 공시 품질에 대한 요구를 높일 수 있다.",
+      "source": "에너지경제신문",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0wenFQWnZpa3JKVWpUR1pfRGR0M3dWa3IwTzFOaXZfN1FPMk1LR3RhUWRObjV4NS1mckQ2cEd6T0hKaW1nTmJxR3JUWHZYVUJ5Q3czSmdzRENfU2M?oc=5"
+    },
+    {
+      "category": "회계·감사·규제",
+      "title": "한경협, IASB 위원장 초청 CFO 간담회…새 회계기준 부담 완화 논의 - 데일리안",
+      "summary": "한국경제인협회가 샘 우즈 IASB(국제회계기준위원회) 위원장을 초청해 주요 그룹 CFO들과 간담회를 열었다. 삼성·SK·현대차 등 주요 그룹의 재무 임원이 참석해 새 회계기준 적용 부담을 줄이는 방안을 논의했다.",
+      "why": "국제회계기준 제정 기구와 국내 대기업 재무 책임자가 직접 만나 현안을 논의한 자리여서 향후 기준 적용 방식에 대한 업계 의견이 전달됐다는 의미가 있다.",
+      "cpa_point": "새 회계기준은 재무제표 표시와 공시 체계, 시스템 대응 비용에 영향을 줄 수 있으므로 감사인도 고객사의 도입 준비 상황과 K-IFRS 변경 동향을 미리 파악해야 한다.",
+      "source": "데일리안",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9uV0owSUI1UDB6bnR2SXYtZzRFbnh2VzF3bUxWc0s2SGFNa0hBU2JtWG1ZTmktZXpCRzFTRXVVNURCaUY0WkZxcVR0VGQteDYteF80?oc=5"
+    },
+    {
+      "category": "회계·감사·규제",
+      "title": "금감원, 종속기업투자주식 손상차손 미인식 지적…당기순이익 과대계상 - Daily NTN",
+      "summary": "금융감독원이 종속기업투자주식의 손상차손을 인식하지 않은 회사를 지적했다. 그 결과 당기순이익이 과대계상됐다는 내용이다.",
+      "why": "감독당국이 손상 인식 여부를 직접 점검한 사례로, 회계처리 오류가 이익에 미치는 영향을 보여준다.",
+      "cpa_point": "종속기업투자주식은 회수가능액 평가가 핵심이므로, 손상 징후 판단과 회수가능액 추정이 적정한지 감사 절차에서 꼼꼼히 검토해야 한다.",
+      "source": "Daily NTN",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1sb0VleXlUYVkzNG8xYWxPS2xuYkRpaWx2aU5LOWdzeGw2X0staE5Uc1lUWW5zWkZ6WDI3eFpKam5hRTNlenQwMmJGbGlmOFc0cGxzd0hCMXBOYXNscEc5N1JodnJFMF9pU0E?oc=5"
+    },
+    {
+      "category": "회계·감사·규제",
+      "title": "보험사 배당 확대 길 열리나…64조 원대 해약환급금준비금 규제 손질 - 제민일보",
+      "summary": "보험사가 쌓아두는 해약환급금준비금 규제를 손질하는 방안이 추진되고 있다. 규모는 수십조원대(보도별로 53조~64조원)로, 규제가 완화되면 보험사의 배당 여력이 커질 수 있다는 관측이다.",
+      "why": "보험사 자본과 배당 정책이 달라질 수 있는 규제 변화여서 금융업 이익 배분과 주주환원에 영향을 준다.",
+      "cpa_point": "준비금은 이익잉여금 처분 항목과 연결되므로, 규제가 바뀌면 배당가능이익과 자본 구성 표시, 그리고 보험사 평가 시 배당 가정이 달라질 수 있다.",
+      "source": "제민일보",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ad2ZWanIyMDZfb0FmYkpCVEJJSnZERmVqd19xVnJBZ05FRmpLZktFWmZGd0ZyTHR6dURjZTZLc3RtZE81RG82T0hrLTkwOXhmbDN6SUlNOGtKeXNJeXdYVzBGcjNVV0U?oc=5"
+    },
+    {
+      "category": "떠오르는 화두",
+      "title": "DI동일 \"미국 법인 주식 162억원어치 취득…지분율 9.7%\"",
+      "summary": "코스피 상장사 DI동일이 미국의 피지컬 AI 로봇(자동 조리로봇) 개발·판매 업체 Aniai의 주식을 162억원어치 취득해 지분율 9.7%를 확보했다고 공시했다. 같은 날 휴머노이드 로봇 위탁생산 계열사 디아이로보틱스 주식 추가 취득과 100억원 규모 제3자배정 유상증자 결정도 함께 알려졌다.",
+      "why": "피지컬 AI와 로봇이 투자 테마로 떠오르면서 기존 제조업체들도 관련 지분 투자와 자금 조달에 나서고 있음을 보여준다.",
+      "cpa_point": "지분 투자는 취득 후 공정가치 평가와 지분법 적용 여부, 자금 조달은 유상증자 대금의 사용 목적과 희석 효과를 확인해야 하는 사안이다.",
+      "source": "연합뉴스 경제 최신기사",
+      "link": "https://www.yna.co.kr/view/AKR20261218164200008"
+    }
+  ],
+  "term": {
+    "word": "손상차손",
+    "explanation": "자산의 회수가능액이 장부금액보다 낮아졌을 때 그 차액을 비용으로 인식하는 회계처리다. 쓰지 않으면 자산과 이익이 실제보다 크게 보이게 된다."
+  },
+  "question": "종속기업투자주식의 손상 징후가 있는지 판단할 때, 감사인은 어떤 정보와 증거를 우선적으로 확인해야 할까?",
+  "keywords": [
+    "회계기준",
+    "손상차손",
+    "한국은행",
+    "피지컬AI",
+    "보험"
+  ],
+  "date": "2026-12-19"
+}
