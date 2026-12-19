@@ -1,0 +1,108 @@
+{
+  "headline": "AI·반도체 쏠림 속에 고금리 부담과 가계대출 규제, 분식·감사 이슈까지 겹치며 시장과 기업의 체력을 점검하는 하루",
+  "articles": [
+    {
+      "category": "거시경제",
+      "title": "새해 은행 대출 숨통 트일 듯…규제 유지에도 한도 재설정",
+      "summary": "금융당국은 내년에도 가계부채 관리 기조를 유지할 방침이다. 다만 새해에는 은행별 가계대출 한도가 새로 설정된다. 규제는 그대로 두되 대출 공급 여력은 다소 늘어날 수 있다는 내용이다.",
+      "why": "가계대출 한도는 은행의 대출 성장과 이자수익, 부동산·소비 흐름에 직접 영향을 준다.",
+      "cpa_point": "은행 및 금융지주 감사에서는 대출 증가율, 대손충당금 적립, 이자수익 추정이 달라질 수 있어 신용위험 평가와 충당금 적정성을 눈여겨봐야 한다.",
+      "source": "연합뉴스 경제 최신기사",
+      "link": "https://www.yna.co.kr/view/AKR20261219058200002"
+    },
+    {
+      "category": "거시경제",
+      "title": "반도체만 웃는 'K자 경제'…이자도 못 버는 기업이 절반[고금리 경고등]②",
+      "summary": "반도체 업종만 호황이고 나머지 업종은 부진한 'K자' 양극화가 나타나고 있다. 고금리 환경에서 영업으로 번 돈으로 이자도 감당하지 못하는 기업이 절반에 이른다고 짚는다.",
+      "why": "일부 업종에 실적이 쏠리면 평균 지표에 가려진 한계기업의 부실 위험이 커질 수 있다.",
+      "cpa_point": "이자보상배율이 낮은 고객사는 계속기업 가정 평가, 손상검토, 차입약정(코버넌트) 위반 여부가 핵심 감사 쟁점이 될 수 있다.",
+      "source": "뉴스1",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9tdmVYdDJrdXZQRk8wSDdzNURYZThVUlpvZ0w3ZVQ2WlA0b3VDTHZNMF9XVzk4SVdUZlBRczRjamZEM2ptNzhHNWl5b2ZDOUlHbTVfdUFUQ0dmYVFqcUxBQkVR?oc=5"
+    },
+    {
+      "category": "산업",
+      "title": "마이크론, 호실적에도 주가 6.2% 급락…중국 반도체 수요·수출 규제 우려 부각",
+      "summary": "마이크론이 사상 최대 실적을 발표했지만 주가는 6.2% 하락했다. 중국 반도체 수요와 수출 규제에 대한 우려가 부각됐다는 분석이다. 다른 보도들은 'AI 메모리 초호황'과 '반도체 경기 정점론'이 충돌했다고 전한다.",
+      "why": "메모리 업황에 대한 기대와 정점 우려가 엇갈리면서 삼성전자·SK하이닉스 등 국내 반도체 주가와 수출 전망에도 영향을 줄 수 있다.",
+      "cpa_point": "반도체 기업이나 관련 투자 대상을 평가할 때 호황기 실적을 그대로 연장한 추정은 위험하므로, 업황 사이클을 반영한 할인율과 재고자산 평가 가정을 점검해야 한다.",
+      "source": "제민일보",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBWSXl5cjd3Z3dMZW10bXJuOS14d0w5NFpsSjJKeDFDZ0J4TVRQUDl3MktzcllJTEtjUkFPTWJmVzkxNTk5SHJFS1lHbUQ3cDFjbzVnME05YmJ0dDkxeE9EeGprSXctdw?oc=5"
+    },
+    {
+      "category": "기업",
+      "title": "한화솔루션 여수사업 여천NCC에 9000억 현물출자, 매출 70% 차이에도 DL케미칼과 '같은 값' 왜",
+      "summary": "한화솔루션이 여수사업을 여천NCC에 약 9000억 원 규모로 현물출자한다. 매출 규모가 70% 차이 나는데도 DL케미칼과 같은 가치로 평가돼 그 배경에 의문이 제기된다.",
+      "why": "현물출자 가치를 어떻게 산정했는지에 따라 주주 간 지분 가치와 형평성 논란이 달라질 수 있다.",
+      "cpa_point": "현물출자 대상 사업의 공정가치 평가는 매출 외에 수익가치, 자산가치, 시너지 가정까지 검토해야 하는 대표적인 밸류에이션 및 회계처리 쟁점이다.",
+      "source": "비즈니스포스트",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1CTUxlSHZpdVRuQ0dDa2FybDVhcGJoZkIwa28zc0hWai1Fa09sTHlYX1B4N1JzZXZMV1NkbkY2QllOanRDc3dPZ2N6RG5aMGdwQkJuLW9XR2duYWVYS0gwcDFTUU1KZnlTNzdncndVWlBrLUU?oc=5"
+    },
+    {
+      "category": "기업",
+      "title": "고금리에 회사채 대신 단기채·PRS…기업 자금조달 판 바뀐다",
+      "summary": "고금리 환경에서 기업들이 회사채 발행 대신 단기채와 PRS(주가수익스왑) 등으로 자금조달 방식을 옮기고 있다.",
+      "why": "조달 수단이 바뀌면 기업의 차입 구조와 만기 분포, 금리·유동성 위험이 달라진다.",
+      "cpa_point": "단기 차입 비중이 커지면 만기 도래에 따른 유동성 위험과 계속기업 평가가 중요해지고, PRS 같은 파생 구조는 계약 조건에 따라 부채 분류와 공시 범위를 따져봐야 한다.",
+      "source": "더퍼블릭",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE53YUVaZDhvRmVFWW4wN3QwNGZnNzhBNkt5TldDMEtxZWZCRWc2VF8xc2g2WWxHbGNYMVJBTC0teTVTWVJSSWVWOVZVaC1UVzhNd1NraE0tUTFMc2UzcXM5NjE4NUFRRVZ6M1dB0gFvQVVfeXFMT2tuOE9XNkhfcTlGZkpSWlVUcmNtb2lBdF9paDdsUHY4ZmZFeDVOSURydWZpR3VoY3M3RGZIbnowX0F5NHhZc01lNURDQ0RoWl9wQUtwOVB4Vm5WMVkyLVJpeEQtU2VRRU5VZlVQMW00?oc=5"
+    },
+    {
+      "category": "회계·감사·규제",
+      "title": "자사주 매입 한도 완화 한달…코스피 상장사 5곳 활용에 그쳐",
+      "summary": "금융당국이 증시 안정을 위해 자사주 일일 매입 한도 규제를 완화한 지 한 달 가까이 지났다. 그러나 이를 활용한 코스피 상장사는 5곳에 그쳤다.",
+      "why": "자사주 매입은 주주환원과 주가 방어의 핵심 수단인데, 규제를 풀어도 기업이 실제로 움직이지 않으면 정책 효과가 제한된다.",
+      "cpa_point": "자사주 취득과 처분은 자본(자기주식) 항목의 회계처리와 배당가능이익 계산에 영향을 주고, 취득 시점의 공시와 자금 여력도 함께 점검해야 한다.",
+      "source": "연합뉴스 경제 최신기사",
+      "link": "https://www.yna.co.kr/view/AKR20261219057400008"
+    },
+    {
+      "category": "회계·감사·규제",
+      "title": "DB증권, 감사인 바꾸고 감사보수 47% 줄였다…회계감사 부실 우려",
+      "summary": "DB증권이 감사인을 교체하면서 감사보수를 47% 낮췄다. 이로 인해 회계감사가 부실해질 수 있다는 우려가 나온다.",
+      "why": "감사보수가 크게 줄면 투입 시간과 인력이 줄어 감사품질이 떨어질 수 있다는 점은 업계 신뢰의 문제다.",
+      "cpa_point": "신입 회계사는 감사보수와 투입시간, 감사품질의 관계, 그리고 감사인 교체 시 독립성과 수임 경쟁 이슈를 직접 체감하게 될 주제다.",
+      "source": "더퍼블릭",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1LaS13eEt1VXI1RW5jZG9VMHp1YjZDT09acG55SWlQZkVoZTZfUUUzay1sLU5tbjBkZWhIN0pZT25Bb1gxSUV6dlBsNExldkJxNmZxTFRSWGhacVlaQ0xON1pqX1ROV29pcmVv0gFvQVVfeXFMTmI0Y28tUl9hWFNWUktFS0UwYXZieHRxRTlQc3JfQ0J6MFBXWV9kY3hFU0NHMlhaaWhIN2s2VWY4UUNwOGczS3hzaFU1X1ktcXYtdkNMOHBKb1NMOW5qSFlxYk8yLURHU0s4ajdELUkw?oc=5"
+    },
+    {
+      "category": "회계·감사·규제",
+      "title": "대우산업개발 1438억 분식에 과징금 13억…감시망 마비가 부른 법정관리",
+      "summary": "대우산업개발이 1438억 원 규모의 분식회계로 과징금 13억 원을 부과받았다. 내부 감시망이 제대로 작동하지 않았고, 이것이 법정관리로 이어졌다는 점을 지적한다.",
+      "why": "분식에 비해 과징금이 작아 보일 수 있어 제재 수준의 적정성과 내부통제의 중요성이 함께 논의된다.",
+      "cpa_point": "대규모 분식은 수익 인식과 자산 평가, 내부회계관리제도의 취약점을 통해 발생하므로, 감사 시 이런 영역의 위험평가와 증거 확보를 특히 신중히 해야 한다.",
+      "source": "센머니",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA3Rm5MUXlUSWl0WEdfLWZWQVhtbjhyaTUxNGhnQzM4dlZJQTg1blR2VU9Ga0ZwWTBleWlCNkpfT0dPV3NybGpjVEpicUV4bU5oZUdlMGlMRUs2WjBTclZKOXRpV0hsZ3lPanVjUQ?oc=5"
+    },
+    {
+      "category": "떠오르는 화두",
+      "title": "AI 투자붐 지속이 '돈줄죄기' 근거…딜레마 직면한 증시",
+      "summary": "AI 투자의 지속 가능성 논란과 AI 인프라 사업의 자금조달 우려로 연말 증시의 불확실성이 커졌다. AI 투자붐이 이어질수록 오히려 긴축적 통화·금융 기조의 근거가 되는 딜레마가 나타난다는 분석이다.",
+      "why": "AI 투자가 증시의 핵심 동력인 만큼 자금조달 환경이 흔들리면 시장 전반의 변동성이 커진다.",
+      "cpa_point": "AI 인프라 투자 기업은 대규모 설비투자와 차입이 늘 수 있어 자산 손상 판단, 감가상각 내용연수, 부채 비율과 같은 재무제표 항목을 주의 깊게 봐야 한다.",
+      "source": "연합뉴스 경제 최신기사",
+      "link": "https://www.yna.co.kr/view/AKR20261219049000008"
+    },
+    {
+      "category": "떠오르는 화두",
+      "title": "BTC·금 하락에 흔들리는 테더 준비금…“초과분 60억달러 유지”(종합)",
+      "summary": "비트코인과 금 가격이 내리면서 스테이블코인 테더의 준비금 안정성에 관심이 쏠렸다. 테더 측은 준비금이 부채를 넘는 초과분을 60억 달러 수준으로 유지하고 있다고 밝혔다.",
+      "why": "스테이블코인은 준비자산의 질과 가격 변동에 따라 신뢰가 좌우되므로 가상자산 시장 전반의 안정성과 연결된다.",
+      "cpa_point": "준비자산의 구성과 공정가치 평가, 그리고 준비금 증명(검증) 방식이 투명하게 공시되는지가 가상자산 관련 회계·감사의 핵심 쟁점이다.",
+      "source": "블록미디어",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE95ZXpHQjNKZFR0QWNwb1JuQVE4VlBoeVBGeGlZblZ6N2VqWmxxQlhVVHFnMnZPN2hZVFNadzhVb2tQU0ZEU3NXNm9sUzYzQXBFYkkxUGFIMUw?oc=5"
+    }
+  ],
+  "term": {
+    "word": "이자보상배율",
+    "explanation": "영업이익을 이자비용으로 나눈 값으로, 기업이 본업에서 번 돈으로 이자를 얼마나 감당할 수 있는지 보여줍니다. 1보다 낮으면 벌어들인 영업이익으로 이자도 못 낸다는 뜻이라 재무 위험 신호로 읽힙니다."
+  },
+  "question": "반도체 호황이 평균 지표를 끌어올리는 'K자 경제'에서, 내가 맡은 감사 고객사가 이자도 못 버는 쪽에 속한다면 계속기업 가정을 어떤 근거로 평가해야 할까요?",
+  "keywords": [
+    "금리",
+    "가계대출",
+    "반도체",
+    "AI",
+    "회계감사"
+  ],
+  "date": "2026-12-20"
+}
