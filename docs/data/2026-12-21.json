@@ -1,0 +1,108 @@
+{
+  "headline": "반도체 수출 호황 속에서도 소비 위축과 자영업 연체가 커지는 가운데, 결산을 앞두고 감사·내부통제·회계 건전성에 대한 경계가 높아지고 있습니다.",
+  "articles": [
+    {
+      "category": "거시경제",
+      "title": "옷·가전 안 산다…소매판매 28개월 만에 최대폭 감소",
+      "summary": "반도체 호황에도 가계의 소비 여력이 줄면서 상품 소비가 2년 4개월 만에 가장 큰 폭으로 감소했다. 옷과 가전 같은 품목의 판매가 줄어든 것이 특징이다.",
+      "why": "수출 호조가 가계 소비 회복으로 이어지지 않는 '양극화된 경기'를 보여주는 지표이기 때문이다.",
+      "cpa_point": "내수 중심 기업은 매출 둔화와 재고 증가로 재고자산 평가손실과 손상 징후를 점검해야 하고, 추정 매출을 쓰는 밸류에이션도 보수적으로 봐야 한다.",
+      "source": "연합뉴스 경제 최신기사",
+      "link": "https://www.yna.co.kr/view/AKR20261218177400002"
+    },
+    {
+      "category": "거시경제",
+      "title": "고금리·내수한파에 멍드는 자영업…대출 연체액 45% 급증",
+      "summary": "고금리 장기화와 내수 부진으로 자영업자의 채무 상환 부담이 커졌다. 그 결과 5대 은행의 개인사업자 대출 연체액이 45% 급증했다.",
+      "why": "자영업 대출 연체는 금융권 건전성과 내수 경기의 부담을 함께 보여주는 신호이다.",
+      "cpa_point": "금융회사 감사에서는 개인사업자 대출의 신용위험 증가 여부와 대손충당금 적립의 적정성이 핵심 점검 항목이 될 수 있다.",
+      "source": "연합뉴스 경제 최신기사",
+      "link": "https://www.yna.co.kr/view/AKR20261220046900002"
+    },
+    {
+      "category": "산업",
+      "title": "올해 삼전닉스 반도체 설비투자 120조대 전망…중장기 속도전",
+      "summary": "삼성전자와 SK하이닉스가 AI 반도체 수요 확대에 대응해 올해 120조원대 설비투자를 집행할 것으로 전망된다. 두 회사는 중장기적으로도 투자 속도를 높이는 흐름이다.",
+      "why": "두 회사의 투자 규모는 국내 설비투자와 반도체 업황 전반에 큰 영향을 미친다.",
+      "cpa_point": "대규모 설비투자는 유형자산 증가, 감가상각비 부담, 자본화 대상 판단과 투자 대비 손상 가능성을 점검할 포인트가 된다.",
+      "source": "연합뉴스 경제 최신기사",
+      "link": "https://www.yna.co.kr/view/AKR20261220035300003"
+    },
+    {
+      "category": "기업",
+      "title": "삼부토건 인수대금 330억 중 185억8500만원 차입…31일 만기, 감사인 \"중요한 불확실성\"",
+      "summary": "삼부토건 인수대금 330억원 가운데 185억8500만원이 차입으로 조달된 것으로 알려졌다. 이 차입금은 31일에 만기가 도래하며, 감사인은 이에 대해 '중요한 불확실성'을 언급했다.",
+      "why": "단기 만기가 임박한 차입 구조와 감사인의 불확실성 언급은 기업의 재무 안정성에 대한 경고 신호이다.",
+      "cpa_point": "만기 도래 차입금의 상환·연장 가능성은 계속기업 가정 평가와 주석 공시, 감사의견 판단에 직접 연결될 수 있다.",
+      "source": "뉴스필드",
+      "link": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxOSW1tQTFkLW5vUmJZQ0FTR1ZGVGdCcnpkOXFPOHJhSFdYN1hTZlNWbi0xNFhqUWdRNG56a2FyOTNuX2xCNGVJTlBvbGNRbG1NT3B4cWZzekxNSE41ejJ1bjk0YVVpSm56azRENXlMZHo3d2JJT1hvSkR3ZWo5aHpOX1pFdUpBM0V2WU9ONzc0WkNNdTlhVndvOTJPT3duVXcwZGpNdTFnVDRaUUotQnpic1d4VzNUZjl3OHpKTUdVNzhhNmRvWnE3TTVROE9uZm8xVGkyMWhQTHk3QzFOM1Y4dzdEVU40enRrTEQyV1k3T1VzRzd6QzFUcnN5NldTM01ydUxrTEpjTFNEQXhOSHNvR3gzSllmUGNSMjZWb1NuWklhNDRPNnQ1NlRPYnZqZHhHQjdaTVR3UTU?oc=5"
+    },
+    {
+      "category": "기업",
+      "title": "신한베트남 또 2억원대 횡령…본점은 두 달 넘게 몰랐다",
+      "summary": "신한은행 베트남 현지법인에서 2억원대 횡령 사고가 또 발생했다. 한국 본점은 현지 지점장이 사고를 파악하고도 두 달 넘게 이를 알지 못한 것으로 전해졌다.",
+      "why": "같은 유형의 사고가 반복되고 보고가 늦어졌다는 점에서 해외법인에 대한 통제 체계의 한계가 드러난다.",
+      "cpa_point": "해외 자회사의 부정·횡령 위험은 내부회계관리제도 평가와 연결재무제표 감사에서 핵심 위험 요소이며, 보고 체계의 지연 여부도 점검 대상이다.",
+      "source": "연합뉴스 경제 최신기사",
+      "link": "https://www.yna.co.kr/view/AKR20261219024100002"
+    },
+    {
+      "category": "회계·감사·규제",
+      "title": "해약준비금 '음의 부채' 제외 추진…손보 준비금 70~80% 감소 전망",
+      "summary": "해약준비금에서 '음의 부채'를 제외하는 방안이 추진되고 있다. 이렇게 되면 손해보험사의 준비금이 70~80% 줄어들 것으로 전망된다.",
+      "why": "보험사의 준비금 산정 방식이 바뀌면 자본 건전성과 주주환원 여력 판단의 기준이 달라질 수 있다.",
+      "cpa_point": "준비금 규모가 크게 변하면 자본·이익잉여금 내 적립금 구조와 배당가능이익 산정, 관련 주석 공시를 함께 검토해야 한다.",
+      "source": "뉴스투데이",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE11ZmtOeW95Z29fdl96WVZzSV9tZnBfZkM3SHFFbl9OYTVkLXpvSzBma3dZNkRDaWpmcm9ZQVRtSEVxMmN2Z1JVWVlyNi02OWlpT2Q4R0pGQXI5NUhiR3c?oc=5"
+    },
+    {
+      "category": "회계·감사·규제",
+      "title": "“한계기업 면밀 감시”…금융당국, 결산 앞두고 회계부정 ‘경고’",
+      "summary": "금융당국이 결산 시기를 앞두고 한계기업을 면밀히 감시하겠다고 밝히며 회계부정에 경고 메시지를 냈다.",
+      "why": "결산기에 한계기업이 실적 압박으로 회계를 왜곡할 유인이 커지기 때문에 당국의 감독 방향을 알아야 한다.",
+      "cpa_point": "한계기업 감사에서는 매출 인식, 자산 손상, 계속기업 평가 등 부정 위험이 높은 계정에 대해 더 강한 회의주의가 필요하다.",
+      "source": "서울경제TV",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5Kc1B0aVlxVmJJMGY1LXU5UFptRW1WM19WY1hZTXhlbjZ6Z040ZW5SWk90ZFQtYUNrRERVOExGWmZ0NVdWNFRDNWhPbUNzM21xbllfNWFfbE0zWHdVVnh0QlNHUkE?oc=5"
+    },
+    {
+      "category": "회계·감사·규제",
+      "title": "[단독]대기업 잡으려 신용등급 높여줬나?…당국, 은행 신용평가 손질",
+      "summary": "은행들이 대기업 대출을 유치하려고 신용등급을 후하게 매긴 것 아니냐는 의혹이 제기됐다. 이에 당국이 은행의 신용평가 체계를 손보기로 했다.",
+      "why": "신용등급이 과대평가되면 대출 위험이 제대로 반영되지 않아 금융 건전성이 흔들릴 수 있다.",
+      "cpa_point": "신용등급은 기대신용손실 산정과 충당금 적립에 연결되므로, 등급 산정의 적정성은 금융회사 감사의 핵심 추정 영역이다.",
+      "source": "머니투데이",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBtaVQ3cFY2MkFOYkJTcFZTMV9aNWxTSjVtR3VkQVI4azlXQXNhOEZUaFZuWXNfQkthQ0stT3FKa2RLOUZQQUdSekZVRkhoWTRDYmhmOUlFQmpTSjBwUzdKY1c1LUkwTWtoajd30gFwQVVfeXFMTldMeEI5X3RlRDVMM1MzclREdmNkcV94eU1qS2J5OHlZVzFHaDU1a00zd2dLUzU3dWh2MFc1T0t4blN4MVlwbTgzS3VFVXBPT3B3RmhDSkNMek16SElWTkRlOTUwV0RlSXFrT3k0WGVYXw?oc=5"
+    },
+    {
+      "category": "떠오르는 화두",
+      "title": "AI가 대신 쇼핑하고 결제하는 시대…카드업계 공동 대응",
+      "summary": "AI가 사람을 대신해 상품을 고르고 결제까지 하는 'AI 대리결제' 시대가 다가오고 있다. 이에 카드업계가 공동으로 대응에 나섰다.",
+      "why": "결제 주체가 사람에서 AI로 바뀌면 결제 안전성과 책임 소재 같은 새로운 규칙이 필요해진다.",
+      "cpa_point": "AI가 개입한 거래가 늘면 거래 승인 통제와 책임 구조, 시스템 신뢰성이 내부통제와 IT 감사의 새로운 점검 대상이 될 수 있다.",
+      "source": "연합뉴스 경제 최신기사",
+      "link": "https://www.yna.co.kr/view/AKR20261219056900002"
+    },
+    {
+      "category": "떠오르는 화두",
+      "title": "딜로이트 직원 38만9450명 급여 기록 털려…사고 발견 80일 만에 통지 시작",
+      "summary": "딜로이트 직원 38만9450명의 급여 기록이 유출됐다. 사고 발견 후 80일이 지나서야 피해 통지가 시작됐다.",
+      "why": "글로벌 회계·컨설팅 법인도 사이버 사고를 피하지 못했고, 대응과 통지가 늦어진 점이 문제로 부각된다.",
+      "cpa_point": "회계법인은 고객과 직원의 민감 정보를 다루므로 정보보안과 사고 대응 체계가 곧 업무 신뢰도이며, 고객사의 사이버 위험 평가에도 참고가 된다.",
+      "source": "위키트리",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4yY2ZTbjNCTDF0LWRnTWVpTFlRa0xibk9FbHZWSW9OTFI0NTJWT3JJWm9ybU0ySllnRkJ3c0dYUXpUaWhPVkN2eHVlYmhVTGxvNHU3ZmtR?oc=5"
+    }
+  ],
+  "term": {
+    "word": "계속기업 가정(Going Concern)",
+    "explanation": "기업이 가까운 미래(통상 보고기간 말로부터 12개월)에 사업을 중단하지 않고 계속 영업한다고 전제하고 재무제표를 작성하는 원칙입니다. 만기 도래 차입금을 갚기 어렵다는 등 이 전제를 흔드는 '중요한 불확실성'이 있으면 주석에 공시해야 하고, 감사인도 감사보고서에서 이를 다룹니다."
+  },
+  "question": "수출 호조와 내수 부진, 자영업 연체 증가가 동시에 나타나는 지금, 감사인은 결산 때 어떤 계정(대손충당금, 재고자산, 계속기업 평가 등)에 가장 먼저 주목해야 할까요?",
+  "keywords": [
+    "소비",
+    "연체",
+    "반도체",
+    "내부통제",
+    "감사"
+  ],
+  "date": "2026-12-21"
+}
